@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Ứng dụng Máy tính bỏ túi đơn giản hỗ trợ biểu thức ngoặc, ưu tiên phép tính và bàn phím — Bài 15 môn CSE122.">
+  <title>Bài 15: Ứng dụng Máy tính bỏ túi đơn giản (Calculator)</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <main>
+    <div class="may-tinh" role="application" aria-label="Máy tính bỏ túi">
+      <div class="man-hinh" aria-live="polite">
+        <div class="phep-tinh" id="phep-tinh">&nbsp;</div>
+        <div class="ket-qua" id="ket-qua">0</div>
+      </div>
+
+      <div class="luoi-phim" id="luoi-phim">
+        <button type="button" class="xoa" data-action="clear" aria-label="Xóa tất cả">C</button>
+        <button type="button" class="op" data-action="paren" aria-label="Dấu ngoặc">( )</button>
+        <button type="button" class="op" data-value="%" aria-label="Chia lấy dư hoặc phần trăm">%</button>
+        <button type="button" class="op" data-value="/" aria-label="Chia">&divide;</button>
+
+        <button type="button" class="so" data-value="7">7</button>
+        <button type="button" class="so" data-value="8">8</button>
+        <button type="button" class="so" data-value="9">9</button>
+        <button type="button" class="op" data-value="*" aria-label="Nhân">&times;</button>
+
+        <button type="button" class="so" data-value="4">4</button>
+        <button type="button" class="so" data-value="5">5</button>
+        <button type="button" class="so" data-value="6">6</button>
+        <button type="button" class="op" data-value="-" aria-label="Trừ">&minus;</button>
+
+        <button type="button" class="so" data-value="1">1</button>
+        <button type="button" class="so" data-value="2">2</button>
+        <button type="button" class="so" data-value="3">3</button>
+        <button type="button" class="op" data-value="+" aria-label="Cộng">+</button>
+
+        <button type="button" class="so rong" data-value="0">0</button>
+        <button type="button" class="so" data-value="." aria-label="Dấu thập phân">.</button>
+        <button type="button" class="bang" data-action="equals" aria-label="Bằng">=</button>
+      </div>
+    </div>
+  </main>
+
+  <script src="js/script.js" defer></script>
+</body>
+</html>
