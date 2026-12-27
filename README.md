@@ -30,6 +30,7 @@
 | `ex20/` | Bài 20: Phòng thí nghiệm hiệu ứng ảnh với CSS3 & SVG Filter | 13 hiệu ứng `filter` (`grayscale`, `invert`, `drop-shadow`, `blur`, `contrast`, `opacity`), `transform` (`scaleX`/`scaleY`/`skewX`), SVG `<filter id="song">`, chữ ánh kim `background-clip: text` |
 | `ex21/` | Bài 21: Bố cục cổng thông tin 4 vùng với CSS Grid Areas | Bản đồ lưới `grid-template-areas` (`banner`, `menu`, `main`, `qc`), cột `200px 1fr 160px`, menu chuyển sắc đỏ, hộp vàng `#FFE082`, `@media` gộp 1 cột trên di động |
 | `ex22/` | Bài 22: Chuyển đổi giao diện Sáng / Tối với CSS Variables & JS | 5 biến màu CSS `:root` & `body.toi`, nút gạt `.cong-gat` (`64px × 32px`, `::after` + `translateX`), `transition` mượt, lưu trạng thái `localStorage` |
+| `ex23/` | Bài 23: Thư viện ảnh nghệ thuật với hiệu ứng Hover Zoom | Lưới ảnh 3 cột `repeat(3, 1fr)`, cắt tràn `overflow: hidden`, phóng to `.o-anh:hover img` (`scale(1.12)`), lớp phủ gradient đáy ảnh |
 
 ## Cấu trúc chuẩn mỗi bài
 
