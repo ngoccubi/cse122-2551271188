@@ -24,6 +24,7 @@
 | `ex14/` | Bài 14: Trang chuyên đề “6 Kỳ quan thiên nhiên Việt Nam” | Kết xuất DOM động từ mảng đối tượng JS (`DocumentFragment`), CSS Grid `repeat(3, 1fr)`, viền nhấn `#2E7D32` |
 | `ex15/` | Bài 15: Ứng dụng Máy tính bỏ túi đơn giản (Calculator) | Bàn phím Grid `repeat(4, 1fr)`, nút `0` (`span 2`), bộ phân tích biểu thức toán học an toàn (không dùng `eval`), hỗ trợ bàn phím |
 | `ex16/` | Bài 16: Ứng dụng Quản lý danh sách việc cần làm (To-do List) | Quản lý mảng trạng thái JS, thêm/xoá/bật tắt `done`, event delegation an toàn XSS, bộ đếm tự động |
+| `ex17/` | Bài 17: Kiểm tra dữ liệu biểu mẫu bằng JavaScript (Form Validation) | Client-side validation (`submit` + `input`), Regex Email, đối chiếu mật khẩu, phản hồi `input.ok` / `input.loi` |
 
 ## Cấu trúc chuẩn mỗi bài
 
