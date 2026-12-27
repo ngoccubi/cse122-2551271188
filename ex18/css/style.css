@@ -1,0 +1,134 @@
+:root {
+  --color-orange: #E65100;
+  --color-green: #2E7D32;
+  --bg-aside: #f4fbf4;
+  --bg-page: #fdfbf7;
+  --bg-card: #FFFFFF;
+  --color-text: #222222;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  padding: 32px 20px;
+  background-color: var(--bg-page);
+  color: var(--color-text);
+  font-family: "Times New Roman", Times, serif;
+}
+
+.bai-bao {
+  width: 100%;
+  max-width: 840px;
+  margin: 0 auto;
+  padding: 28px 32px;
+  background-color: var(--bg-card);
+  border-radius: 10px;
+  box-shadow: 0 10px 28px rgba(0, 0, 0, 0.06);
+}
+
+h1 {
+  margin: 0 0 18px;
+  font-size: 30px;
+  font-weight: 700;
+  line-height: 1.25;
+  color: var(--color-orange);
+}
+
+h1 span {
+  display: block;
+  font-size: 0.6em;
+  font-weight: 400;
+  margin-top: 2px;
+}
+
+.cot-bai {
+  display: grid;
+  grid-template-columns: 2fr 1fr;
+  gap: 24px;
+  align-items: start;
+}
+
+.cot-bai p {
+  margin: 0 0 14px;
+  font-size: 16px;
+  line-height: 1.7;
+  text-align: justify;
+}
+
+.cot-bai p:last-of-type {
+  margin-bottom: 0;
+}
+
+.cot-bai p:first-of-type::first-letter {
+  float: left;
+  font-size: 3rem;
+  font-weight: 700;
+  line-height: 0.85;
+  padding: 0.1rem 0.35rem 0 0;
+  color: var(--color-orange);
+}
+
+.hinh-minh-hoa {
+  margin: 0;
+}
+
+.hinh-minh-hoa img {
+  display: block;
+  width: 100%;
+  height: auto;
+  border-radius: 8px;
+  box-shadow: 0 6px 16px rgba(0, 0, 0, 0.12);
+}
+
+.hop-phu {
+  border: 2px solid var(--color-green);
+  background-color: var(--bg-aside);
+  border-radius: 8px;
+  padding: 16px 20px;
+  margin-top: 20px;
+}
+
+.hop-phu h2 {
+  margin: 0 0 10px;
+  font-size: 18px;
+  font-weight: 700;
+  font-style: italic;
+  color: var(--color-green);
+}
+
+.hop-phu ul {
+  margin: 0;
+  padding-left: 20px;
+  columns: 2;
+  column-gap: 32px;
+  line-height: 1.85;
+}
+
+.hop-phu li {
+  break-inside: avoid;
+}
+
+@media (max-width: 680px) {
+  body {
+    padding: 16px 12px;
+  }
+
+  .bai-bao {
+    padding: 20px;
+  }
+
+  .cot-bai {
+    grid-template-columns: 1fr;
+    gap: 16px;
+  }
+
+  .hop-phu ul {
+    columns: 1;
+  }
+}
