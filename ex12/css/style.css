@@ -1,0 +1,166 @@
+:root {
+  --color-red: #C62828;
+  --color-blue: #1565C0;
+  --border-calendar: #ccc;
+  --bg-card: rgba(255, 255, 255, 0.94);
+  --bg-white: #FFFFFF;
+  --color-btn: #546e7a;
+  --color-btn-hover: #37474f;
+  --color-text: #222222;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  padding: 24px 16px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background-color: #eef2f5;
+  background-image: url("../images/nen.gif");
+  background-repeat: repeat;
+  color: var(--color-text);
+  font-family: "Times New Roman", Times, serif;
+}
+
+.khung-bai {
+  width: 100%;
+  max-width: 420px;
+  padding: 22px;
+  background-color: var(--bg-card);
+  border-radius: 10px;
+  box-shadow: 0 12px 30px rgba(0, 0, 0, 0.14);
+  text-align: center;
+}
+
+.to-lich {
+  padding: 20px 16px;
+  background-color: var(--bg-white);
+  border: 1px solid var(--border-calendar);
+  border-radius: 8px;
+}
+
+.to-lich .nam {
+  font-size: 14px;
+  font-weight: 700;
+  color: var(--color-red);
+  margin-bottom: 4px;
+}
+
+.to-lich .thang {
+  font-size: 18px;
+  font-weight: 700;
+  color: var(--color-blue);
+  margin-bottom: 6px;
+}
+
+.to-lich .ngay {
+  font-size: 52px;
+  font-weight: 700;
+  line-height: 1.1;
+  color: var(--color-red);
+  margin: 4px 0 8px;
+}
+
+.to-lich .thu {
+  font-size: 18px;
+  font-weight: 700;
+  color: var(--color-blue);
+}
+
+.chao {
+  margin: 16px 0;
+  font-size: 17px;
+  font-style: italic;
+  font-weight: 700;
+  color: var(--color-red);
+}
+
+#form-lich {
+  display: flex;
+  gap: 10px;
+  align-items: flex-end;
+  justify-content: center;
+  padding: 14px 12px;
+  border: 2px solid var(--color-blue);
+  border-radius: 8px;
+  background-color: var(--bg-white);
+  font-family: Arial, "Segoe UI", sans-serif;
+}
+
+.o-nhap {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 4px;
+}
+
+.o-nhap label {
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--color-text);
+}
+
+.o-nhap input {
+  width: 68px;
+  padding: 6px 8px;
+  border: 1px solid #cbd5e1;
+  border-radius: 6px;
+  font: inherit;
+  font-size: 14px;
+  text-align: center;
+  color: var(--color-text);
+}
+
+.o-nhap input#nhap-nam {
+  width: 78px;
+}
+
+.o-nhap input:focus {
+  outline: none;
+  border-color: var(--color-blue);
+  box-shadow: 0 0 0 3px rgba(21, 101, 192, 0.16);
+}
+
+.nut-in {
+  padding: 8px 14px;
+  border: none;
+  border-radius: 6px;
+  background-color: var(--color-btn);
+  color: #FFFFFF;
+  font: inherit;
+  font-size: 14px;
+  font-weight: 700;
+  cursor: pointer;
+  transition: background-color 0.15s ease, transform 0.15s ease;
+}
+
+.nut-in:hover {
+  background-color: var(--color-btn-hover);
+  transform: translateY(-1px);
+}
+
+.thong-bao-loi {
+  margin: 10px 0 0;
+  min-height: 18px;
+  font-family: Arial, "Segoe UI", sans-serif;
+  font-size: 13px;
+  color: var(--color-red);
+}
+
+@media (max-width: 440px) {
+  .khung-bai {
+    padding: 16px;
+  }
+
+  #form-lich {
+    flex-wrap: wrap;
+    gap: 8px;
+  }
+}
