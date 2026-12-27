@@ -28,6 +28,7 @@
 | `ex18/` | Bài 18: Bài viết “Bông điên điển” & Danh sách ẩm thực 2 cột | Lưới 2 cột `2fr 1fr`, Drop Cap chỉ đoạn 1 (`:first-of-type::first-letter`), `<aside>` chia 2 cột bằng `columns: 2` |
 | `ex19/` | Bài 19: Trang địa danh “Mũi Né – Huyền bí và quyến rũ” | Lưới 2 cột `300px 1fr`, ảnh bo góc & `box-shadow`, tiêu đề vàng đồng `text-shadow` kép, khung viền nét đứt `#E07B00`, tô nổi bật từ khóa địa danh |
 | `ex20/` | Bài 20: Phòng thí nghiệm hiệu ứng ảnh với CSS3 & SVG Filter | 13 hiệu ứng `filter` (`grayscale`, `invert`, `drop-shadow`, `blur`, `contrast`, `opacity`), `transform` (`scaleX`/`scaleY`/`skewX`), SVG `<filter id="song">`, chữ ánh kim `background-clip: text` |
+| `ex21/` | Bài 21: Bố cục cổng thông tin 4 vùng với CSS Grid Areas | Bản đồ lưới `grid-template-areas` (`banner`, `menu`, `main`, `qc`), cột `200px 1fr 160px`, menu chuyển sắc đỏ, hộp vàng `#FFE082`, `@media` gộp 1 cột trên di động |
 
 ## Cấu trúc chuẩn mỗi bài
 
