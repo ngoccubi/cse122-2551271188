@@ -26,6 +26,7 @@
 | `ex16/` | Bài 16: Ứng dụng Quản lý danh sách việc cần làm (To-do List) | Quản lý mảng trạng thái JS, thêm/xoá/bật tắt `done`, event delegation an toàn XSS, bộ đếm tự động |
 | `ex17/` | Bài 17: Kiểm tra dữ liệu biểu mẫu bằng JavaScript (Form Validation) | Client-side validation (`submit` + `input`), Regex Email, đối chiếu mật khẩu, phản hồi `input.ok` / `input.loi` |
 | `ex18/` | Bài 18: Bài viết “Bông điên điển” & Danh sách ẩm thực 2 cột | Lưới 2 cột `2fr 1fr`, Drop Cap chỉ đoạn 1 (`:first-of-type::first-letter`), `<aside>` chia 2 cột bằng `columns: 2` |
+| `ex19/` | Bài 19: Trang địa danh “Mũi Né – Huyền bí và quyến rũ” | Lưới 2 cột `300px 1fr`, ảnh bo góc & `box-shadow`, tiêu đề vàng đồng `text-shadow` kép, khung viền nét đứt `#E07B00`, tô nổi bật từ khóa địa danh |
 
 ## Cấu trúc chuẩn mỗi bài
 
