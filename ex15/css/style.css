@@ -1,0 +1,157 @@
+:root {
+  --bg-page: #0f172a;
+  --bg-body: #111827;
+  --bg-screen: #022c22;
+  --color-screen: #4ade80;
+  --color-num: #25313f;
+  --color-num-hover: #334155;
+  --color-op: #0d6efd;
+  --color-op-hover: #0b5ed7;
+  --color-eq: #16a34a;
+  --color-eq-hover: #15803d;
+  --color-clear: #dc2626;
+  --color-clear-hover: #b91c1c;
+  --color-white: #FFFFFF;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  padding: 24px 16px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: radial-gradient(circle at top, #1e293b, var(--bg-page));
+  font-family: Arial, "Segoe UI", sans-serif;
+}
+
+main {
+  width: 100%;
+  display: flex;
+  justify-content: center;
+}
+
+.may-tinh {
+  width: 100%;
+  max-width: 320px;
+  padding: 18px;
+  background-color: var(--bg-body);
+  border-radius: 16px;
+  box-shadow: 0 20px 50px rgba(0, 0, 0, 0.5);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+.man-hinh {
+  background-color: var(--bg-screen);
+  color: var(--color-screen);
+  font-family: "Courier New", monospace;
+  text-align: right;
+  padding: 14px 16px;
+  border-radius: 10px;
+  margin-bottom: 16px;
+  box-shadow: inset 0 2px 8px rgba(0, 0, 0, 0.45);
+  overflow: hidden;
+}
+
+.phep-tinh {
+  min-height: 22px;
+  font-size: 15px;
+  opacity: 0.82;
+  white-space: nowrap;
+  overflow-x: auto;
+  scrollbar-width: none;
+}
+
+.ket-qua {
+  font-size: 34px;
+  font-weight: 700;
+  line-height: 1.25;
+  margin-top: 4px;
+  white-space: nowrap;
+  overflow-x: auto;
+  scrollbar-width: none;
+}
+
+.luoi-phim {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 9px;
+}
+
+.luoi-phim button {
+  height: 54px;
+  border: none;
+  border-radius: 10px;
+  color: var(--color-white);
+  font: inherit;
+  font-size: 19px;
+  font-weight: 700;
+  cursor: pointer;
+  transition: background-color 0.15s ease, transform 0.1s ease;
+}
+
+.luoi-phim button:active {
+  transform: scale(0.96);
+}
+
+.luoi-phim button:focus-visible {
+  outline: 2px solid var(--color-screen);
+  outline-offset: 2px;
+}
+
+.so {
+  background-color: var(--color-num);
+}
+
+.so:hover {
+  background-color: var(--color-num-hover);
+}
+
+.op {
+  background-color: var(--color-op);
+}
+
+.op:hover {
+  background-color: var(--color-op-hover);
+}
+
+.bang {
+  background-color: var(--color-eq);
+}
+
+.bang:hover {
+  background-color: var(--color-eq-hover);
+}
+
+.xoa {
+  background-color: var(--color-clear);
+}
+
+.xoa:hover {
+  background-color: var(--color-clear-hover);
+}
+
+.rong {
+  grid-column: span 2;
+}
+
+@media (max-width: 360px) {
+  .may-tinh {
+    padding: 14px;
+  }
+
+  .luoi-phim button {
+    height: 48px;
+    font-size: 17px;
+  }
+
+  .ket-qua {
+    font-size: 28px;
+  }
+}
