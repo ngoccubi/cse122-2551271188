@@ -19,12 +19,14 @@
 | `ex09/` | Bài 09: Trang Hồ sơ cá nhân trực tuyến (CV Online) | Thẻ CV 2 cột (`280px 1fr`), Avatar tròn Flexbox (`border-radius: 50%`), chip kỹ năng (`border-radius: 999px`) |
 | `ex10/` | Bài 10: Trang Biểu mẫu liên hệ khách hàng (HTML5 Form) | Biểu mẫu `<form>`, `<label for>`, `input` (`text`/`email`/`tel`/`checkbox`), `<select>`, `<textarea>`, nút `submit`/`reset` |
 | `ex11/` | Bài 11: Thư viện ảnh danh thắng Việt Nam (`figure` / `figcaption`) | Lưới 3 cột (`repeat(3, 1fr)`), `<figure>` / `<figcaption>`, `height: 170px; object-fit: cover;`, giao diện tối `#0f172a` |
+| `ex12/` | Bài 12: Ứng dụng In lịch tờ theo Ngày – Tháng – Năm | `new Date(year, monthIndex, day)`, `Intl.DateTimeFormat('vi-VN')`, `submit` & `event.preventDefault()`, kiểm tra ngày hợp lệ |
 
 ## Cấu trúc chuẩn mỗi bài
 
 Mỗi bài tập được tổ chức trong một thư mục `exNN/` riêng biệt:
 - `index.html`: trang chính của bài tập.
 - `css/style.css`: toàn bộ định dạng CSS, liên kết qua đường dẫn tương đối `css/style.css`.
+- `js/script.js`: toàn bộ mã JavaScript (với các bài tương tác).
 - `images/`: tài nguyên hình ảnh của bài (nếu có).
 
 ## Cách xem bài làm
