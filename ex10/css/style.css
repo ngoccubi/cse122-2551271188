@@ -1,0 +1,186 @@
+:root {
+  --color-primary: #0f766e;
+  --color-primary-hover: #0d635c;
+  --bg-reset: #e2e8f0;
+  --bg-reset-hover: #cbd5e1;
+  --border-input: #cbd5e1;
+  --bg-page: #f1f5f9;
+  --bg-card: #FFFFFF;
+  --color-white: #FFFFFF;
+  --color-text: #1e293b;
+  --color-label: #334155;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  padding: 28px 20px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background-color: var(--bg-page);
+  color: var(--color-text);
+  font-family: Arial, "Segoe UI", sans-serif;
+}
+
+main {
+  width: 100%;
+  max-width: 660px;
+}
+
+.the-form {
+  width: 100%;
+  max-width: 660px;
+  background-color: var(--bg-card);
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 14px 36px rgba(15, 118, 110, 0.14);
+}
+
+.the-form header {
+  background-color: var(--color-primary);
+  color: var(--color-white);
+  padding: 20px 26px;
+}
+
+.the-form header h1 {
+  margin: 0 0 6px;
+  font-size: 22px;
+  font-weight: 700;
+}
+
+.the-form header p {
+  margin: 0;
+  font-size: 14px;
+  opacity: 0.92;
+}
+
+.noi-dung-form {
+  padding: 24px 26px;
+}
+
+.dong-2-cot {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 16px;
+}
+
+.nhom-truong {
+  margin-bottom: 16px;
+}
+
+.nhom-truong label {
+  display: block;
+  margin-bottom: 6px;
+  font-size: 13px;
+  font-weight: 700;
+  color: var(--color-label);
+}
+
+input:not([type="checkbox"]),
+select,
+textarea {
+  width: 100%;
+  padding: 9px 12px;
+  border: 1px solid var(--border-input);
+  border-radius: 6px;
+  background-color: var(--bg-card);
+  color: var(--color-text);
+  font: inherit;
+  font-size: 14px;
+  transition: border-color 0.15s ease, box-shadow 0.15s ease;
+}
+
+input:not([type="checkbox"]):focus,
+select:focus,
+textarea:focus {
+  outline: none;
+  border-color: var(--color-primary);
+  box-shadow: 0 0 0 3px rgba(15, 118, 110, 0.16);
+}
+
+textarea {
+  resize: vertical;
+  min-height: 96px;
+}
+
+.nhom-kiem {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin-bottom: 20px;
+}
+
+.nhom-kiem input[type="checkbox"] {
+  width: 16px;
+  height: 16px;
+  margin: 0;
+  accent-color: var(--color-primary);
+  cursor: pointer;
+}
+
+.nhom-kiem label {
+  font-size: 14px;
+  color: var(--color-label);
+  cursor: pointer;
+}
+
+.nhom-nut {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+.nut-gui,
+.nut-xoa {
+  padding: 10px 20px;
+  border: none;
+  border-radius: 6px;
+  font: inherit;
+  font-size: 14px;
+  font-weight: 700;
+  cursor: pointer;
+  transition: background-color 0.15s ease, transform 0.15s ease;
+}
+
+.nut-gui {
+  background-color: var(--color-primary);
+  color: var(--color-white);
+}
+
+.nut-gui:hover {
+  background-color: var(--color-primary-hover);
+  transform: translateY(-1px);
+}
+
+.nut-xoa {
+  background-color: var(--bg-reset);
+  color: var(--color-text);
+}
+
+.nut-xoa:hover {
+  background-color: var(--bg-reset-hover);
+  transform: translateY(-1px);
+}
+
+@media (max-width: 600px) {
+  body {
+    padding: 16px;
+  }
+
+  .the-form header,
+  .noi-dung-form {
+    padding: 18px 20px;
+  }
+
+  .dong-2-cot {
+    grid-template-columns: 1fr;
+    gap: 0;
+  }
+}
