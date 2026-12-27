@@ -13,6 +13,7 @@
 | `ex03/` | Bài 03: Trang giới thiệu Di sản Vịnh Hạ Long | Nền biển chuyển sắc, hộp Sapo, Drop Cap (`::first-letter`), ảnh nổi bên phải, `@media` |
 | `ex04/` | Bài 04: Trang giới thiệu thành phố Đà Nẵng | Tiêu đề 2 dòng `<h1>` + `<span>`, `object-fit: cover`, Drop Cap màu đỏ, thanh tiêu đề phụ căn phải, `<strong>` |
 | `ex05/` | Bài 05: Trang giới thiệu Công ty Hoa tươi Nhân Ái | CSS Grid 2 cột (`220px 1fr`), danh sách `square` & `circle`, nhãn mục hồng, liên kết bản quyền |
+| `ex06/` | Bài 06: Bảng danh sách “Các món ngon Hà Nội” | Bảng ngữ nghĩa (`<table>`, `<thead>`, `<tbody>`), `border-collapse: collapse`, zebra `nth-child(even)`, CSS Grid |
 
 ## Cấu trúc chuẩn mỗi bài
 
