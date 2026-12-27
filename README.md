@@ -31,6 +31,7 @@
 | `ex21/` | Bài 21: Bố cục cổng thông tin 4 vùng với CSS Grid Areas | Bản đồ lưới `grid-template-areas` (`banner`, `menu`, `main`, `qc`), cột `200px 1fr 160px`, menu chuyển sắc đỏ, hộp vàng `#FFE082`, `@media` gộp 1 cột trên di động |
 | `ex22/` | Bài 22: Chuyển đổi giao diện Sáng / Tối với CSS Variables & JS | 5 biến màu CSS `:root` & `body.toi`, nút gạt `.cong-gat` (`64px × 32px`, `::after` + `translateX`), `transition` mượt, lưu trạng thái `localStorage` |
 | `ex23/` | Bài 23: Thư viện ảnh nghệ thuật với hiệu ứng Hover Zoom | Lưới ảnh 3 cột `repeat(3, 1fr)`, cắt tràn `overflow: hidden`, phóng to `.o-anh:hover img` (`scale(1.12)`), lớp phủ gradient đáy ảnh |
+| `ex24/` | Bài 24: Bảng giá dịch vụ 3 gói chuyên nghiệp (Pricing Table) | Lưới 3 cột `repeat(3, 1fr)`, gói nổi bật `.plan.hot` (`2px solid #4f46e5`, `translateY(-10px)`), Flexbox dọc căn đáy nút (`flex: 1`), `@media` 1 cột `≤768px` |
 
 ## Cấu trúc chuẩn mỗi bài
 
