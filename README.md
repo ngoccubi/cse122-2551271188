@@ -25,6 +25,7 @@
 | `ex15/` | Bài 15: Ứng dụng Máy tính bỏ túi đơn giản (Calculator) | Bàn phím Grid `repeat(4, 1fr)`, nút `0` (`span 2`), bộ phân tích biểu thức toán học an toàn (không dùng `eval`), hỗ trợ bàn phím |
 | `ex16/` | Bài 16: Ứng dụng Quản lý danh sách việc cần làm (To-do List) | Quản lý mảng trạng thái JS, thêm/xoá/bật tắt `done`, event delegation an toàn XSS, bộ đếm tự động |
 | `ex17/` | Bài 17: Kiểm tra dữ liệu biểu mẫu bằng JavaScript (Form Validation) | Client-side validation (`submit` + `input`), Regex Email, đối chiếu mật khẩu, phản hồi `input.ok` / `input.loi` |
+| `ex18/` | Bài 18: Bài viết “Bông điên điển” & Danh sách ẩm thực 2 cột | Lưới 2 cột `2fr 1fr`, Drop Cap chỉ đoạn 1 (`:first-of-type::first-letter`), `<aside>` chia 2 cột bằng `columns: 2` |
 
 ## Cấu trúc chuẩn mỗi bài
 
