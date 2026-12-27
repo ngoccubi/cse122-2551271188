@@ -21,6 +21,7 @@
 | `ex11/` | Bài 11: Thư viện ảnh danh thắng Việt Nam (`figure` / `figcaption`) | Lưới 3 cột (`repeat(3, 1fr)`), `<figure>` / `<figcaption>`, `height: 170px; object-fit: cover;`, giao diện tối `#0f172a` |
 | `ex12/` | Bài 12: Ứng dụng In lịch tờ theo Ngày – Tháng – Năm | `new Date(year, monthIndex, day)`, `Intl.DateTimeFormat('vi-VN')`, `submit` & `event.preventDefault()`, kiểm tra ngày hợp lệ |
 | `ex13/` | Bài 13: Đồng hồ số điện tử thời gian thực (`setInterval`) | Tách chữ số `Math.floor(n / 10)` & `n % 10`, ánh xạ `00.gif`–`09.gif` & `haicham.gif`, `setInterval(capNhat, 1000)` |
+| `ex14/` | Bài 14: Trang chuyên đề “6 Kỳ quan thiên nhiên Việt Nam” | Kết xuất DOM động từ mảng đối tượng JS (`DocumentFragment`), CSS Grid `repeat(3, 1fr)`, viền nhấn `#2E7D32` |
 
 ## Cấu trúc chuẩn mỗi bài
 
