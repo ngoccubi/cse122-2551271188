@@ -18,6 +18,7 @@
 | `ex08/` | Bài 08: Cổng thông tin chuyên mục “Ai? Cái gì? Ở đâu?” | Bố cục Sidebar Menu + Nội dung (`210px 1fr`), neo nội bộ `#top`, `scroll-behavior: smooth`, lưới bài viết `1fr 140px` |
 | `ex09/` | Bài 09: Trang Hồ sơ cá nhân trực tuyến (CV Online) | Thẻ CV 2 cột (`280px 1fr`), Avatar tròn Flexbox (`border-radius: 50%`), chip kỹ năng (`border-radius: 999px`) |
 | `ex10/` | Bài 10: Trang Biểu mẫu liên hệ khách hàng (HTML5 Form) | Biểu mẫu `<form>`, `<label for>`, `input` (`text`/`email`/`tel`/`checkbox`), `<select>`, `<textarea>`, nút `submit`/`reset` |
+| `ex11/` | Bài 11: Thư viện ảnh danh thắng Việt Nam (`figure` / `figcaption`) | Lưới 3 cột (`repeat(3, 1fr)`), `<figure>` / `<figcaption>`, `height: 170px; object-fit: cover;`, giao diện tối `#0f172a` |
 
 ## Cấu trúc chuẩn mỗi bài
 
