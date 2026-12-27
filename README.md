@@ -15,6 +15,7 @@
 | `ex05/` | Bài 05: Trang giới thiệu Công ty Hoa tươi Nhân Ái | CSS Grid 2 cột (`220px 1fr`), danh sách `square` & `circle`, nhãn mục hồng, liên kết bản quyền |
 | `ex06/` | Bài 06: Bảng danh sách “Các món ngon Hà Nội” | Bảng ngữ nghĩa (`<table>`, `<thead>`, `<tbody>`), `border-collapse: collapse`, zebra `nth-child(even)`, CSS Grid |
 | `ex07/` | Bài 07: Trang chương trình khuyến mãi dầu gội Double Rich | Dải tiêu đề kép, CSS Grid `1fr 1px 1fr` với `.than-bai::before` ngăn dọc, ảnh nổi `float: right` |
+| `ex08/` | Bài 08: Cổng thông tin chuyên mục “Ai? Cái gì? Ở đâu?” | Bố cục Sidebar Menu + Nội dung (`210px 1fr`), neo nội bộ `#top`, `scroll-behavior: smooth`, lưới bài viết `1fr 140px` |
 
 ## Cấu trúc chuẩn mỗi bài
 
