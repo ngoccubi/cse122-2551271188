@@ -4,13 +4,21 @@
 - **Mã sinh viên:** `2551271188`
 - **Repository:** `cse122-2551271188`
 
-## Cấu trúc bài tập
+## Danh sách bài tập đã hoàn thành
 
 | Thư mục | Tên bài tập | Kỹ thuật trọng tâm |
 |---|---|---|
 | `ex01/` | Bài 01: Trang thơ “Bốn mùa” | HTML5 ngữ nghĩa (`<article>`, `<h1>`, `<p>`, `<br>`, `<hr>`), `:root`, Flexbox |
 | `ex02/` | Bài 02: Quảng cáo tour du lịch “Hành trình Trung Hoa” | `linear-gradient`, `text-shadow`, `text-align: justify`, `float: right`, `@media` |
 | `ex03/` | Bài 03: Trang giới thiệu Di sản Vịnh Hạ Long | Nền biển chuyển sắc, hộp Sapo, Drop Cap (`::first-letter`), ảnh nổi bên phải, `@media` |
+| `ex04/` | Bài 04: Trang giới thiệu thành phố Đà Nẵng | Tiêu đề 2 dòng `<h1>` + `<span>`, `object-fit: cover`, Drop Cap màu đỏ, thanh tiêu đề phụ căn phải, `<strong>` |
+
+## Cấu trúc chuẩn mỗi bài
+
+Mỗi bài tập được tổ chức trong một thư mục `exNN/` riêng biệt:
+- `index.html`: trang chính của bài tập.
+- `css/style.css`: toàn bộ định dạng CSS, liên kết qua đường dẫn tương đối `css/style.css`.
+- `images/`: tài nguyên hình ảnh của bài (nếu có).
 
 ## Cách xem bài làm
 
