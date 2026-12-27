@@ -1,6 +1,6 @@
 # CSE122 — Phát triển ứng dụng Web cơ bản
 
-- **Sinh viên:** Nguyễn Thành Ngọc
+- **Sinh viên:** Nguyễn Thanh Ngọc
 - **Mã sinh viên:** `2551271188`
 - **Repository:** `cse122-2551271188`
 
