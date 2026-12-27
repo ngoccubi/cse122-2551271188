@@ -1,0 +1,205 @@
+:root {
+  --bg-page: #0e1217;
+  --bg-stage: #1c2226;
+  --bg-btn: #252c32;
+  --bg-btn-hover: #323c44;
+  --border-btn: #3a444d;
+  --accent-blue: #0d6efd;
+  --text-light: #e5e7eb;
+  --radius-stage: 12px;
+  --radius-btn: 6px;
+  --font-sans: "Segoe UI", Arial, sans-serif;
+  --font-display: "Times New Roman", Times, serif;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  padding: 36px 20px;
+  background-color: var(--bg-page);
+  color: var(--text-light);
+  font-family: var(--font-sans);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.svg-bo-loc {
+  position: absolute;
+  width: 0;
+  height: 0;
+  overflow: hidden;
+  pointer-events: none;
+}
+
+.phong-thi-nghiem {
+  width: 100%;
+  max-width: 760px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 24px;
+}
+
+.khung-anh {
+  width: 100%;
+  max-width: 480px;
+  padding: 28px 32px;
+  background-color: var(--bg-stage);
+  border-radius: var(--radius-stage);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  box-shadow: 0 14px 36px rgba(0, 0, 0, 0.45);
+  text-align: center;
+}
+
+.hien-thi-anh {
+  margin: 0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 16px;
+}
+
+.anh-hoa {
+  display: block;
+  width: 100%;
+  max-width: 240px;
+  height: auto;
+  border-radius: 8px;
+  transition: filter 0.35s ease, transform 0.35s ease;
+  will-change: filter, transform;
+}
+
+.chu-nghe-thuat {
+  font-family: var(--font-display);
+  font-size: 28px;
+  font-style: italic;
+  font-weight: 700;
+  letter-spacing: 0.5px;
+  background: linear-gradient(90deg, #b8860b 0%, #ffd700 40%, #fff1a8 60%, #c9971a 100%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+.thanh-nut {
+  width: 100%;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 10px;
+}
+
+.nut-hieu-ung {
+  appearance: none;
+  padding: 9px 16px;
+  border-radius: var(--radius-btn);
+  border: 1px solid var(--border-btn);
+  background-color: var(--bg-btn);
+  color: var(--text-light);
+  font-family: var(--font-sans);
+  font-size: 14px;
+  font-weight: 500;
+  cursor: pointer;
+  transition: background-color 0.2s ease, border-color 0.2s ease, transform 0.15s ease, box-shadow 0.2s ease;
+}
+
+.nut-hieu-ung:hover {
+  background-color: var(--bg-btn-hover);
+  border-color: #52606d;
+}
+
+.nut-hieu-ung:focus-visible {
+  outline: 2px solid #60a5fa;
+  outline-offset: 2px;
+}
+
+.nut-hieu-ung.active {
+  background-color: var(--accent-blue);
+  border-color: var(--accent-blue);
+  color: #ffffff;
+  box-shadow: 0 0 12px rgba(13, 110, 253, 0.45);
+}
+
+/* 13 hiệu ứng ảnh CSS3 & SVG Filter */
+.fx-gray {
+  filter: grayscale(1);
+}
+
+.fx-xray {
+  filter: invert(1) grayscale(1);
+}
+
+.fx-invert {
+  filter: invert(1);
+}
+
+.fx-fliph {
+  transform: scaleX(-1);
+}
+
+.fx-flipv {
+  transform: scaleY(-1);
+}
+
+.fx-glow {
+  filter: drop-shadow(0 0 14px #ffd700);
+}
+
+.fx-shadow {
+  filter: drop-shadow(6px 6px 8px rgba(0, 0, 0, 0.75));
+}
+
+.fx-bold-shadow {
+  filter: drop-shadow(8px 8px 0 rgba(0, 0, 0, 0.95));
+}
+
+.fx-drop-shadow {
+  filter: drop-shadow(14px 14px 12px rgba(0, 0, 0, 0.85));
+}
+
+.fx-blur {
+  filter: blur(3px);
+}
+
+.fx-wave {
+  filter: url(#song);
+  transform: skewX(6deg);
+}
+
+.fx-mask {
+  filter: contrast(1.8) brightness(0.85);
+}
+
+.fx-alpha {
+  filter: opacity(0.4);
+}
+
+@media (max-width: 600px) {
+  body {
+    padding: 24px 14px;
+  }
+
+  .khung-anh {
+    padding: 20px;
+  }
+
+  .anh-hoa {
+    max-width: 200px;
+  }
+
+  .chu-nghe-thuat {
+    font-size: 24px;
+  }
+
+  .nut-hieu-ung {
+    padding: 8px 12px;
+    font-size: 13px;
+  }
+}
