@@ -20,6 +20,7 @@
 | `ex10/` | Bài 10: Trang Biểu mẫu liên hệ khách hàng (HTML5 Form) | Biểu mẫu `<form>`, `<label for>`, `input` (`text`/`email`/`tel`/`checkbox`), `<select>`, `<textarea>`, nút `submit`/`reset` |
 | `ex11/` | Bài 11: Thư viện ảnh danh thắng Việt Nam (`figure` / `figcaption`) | Lưới 3 cột (`repeat(3, 1fr)`), `<figure>` / `<figcaption>`, `height: 170px; object-fit: cover;`, giao diện tối `#0f172a` |
 | `ex12/` | Bài 12: Ứng dụng In lịch tờ theo Ngày – Tháng – Năm | `new Date(year, monthIndex, day)`, `Intl.DateTimeFormat('vi-VN')`, `submit` & `event.preventDefault()`, kiểm tra ngày hợp lệ |
+| `ex13/` | Bài 13: Đồng hồ số điện tử thời gian thực (`setInterval`) | Tách chữ số `Math.floor(n / 10)` & `n % 10`, ánh xạ `00.gif`–`09.gif` & `haicham.gif`, `setInterval(capNhat, 1000)` |
 
 ## Cấu trúc chuẩn mỗi bài
 
