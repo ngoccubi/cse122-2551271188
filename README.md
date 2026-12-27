@@ -17,6 +17,7 @@
 | `ex07/` | Bài 07: Trang chương trình khuyến mãi dầu gội Double Rich | Dải tiêu đề kép, CSS Grid `1fr 1px 1fr` với `.than-bai::before` ngăn dọc, ảnh nổi `float: right` |
 | `ex08/` | Bài 08: Cổng thông tin chuyên mục “Ai? Cái gì? Ở đâu?” | Bố cục Sidebar Menu + Nội dung (`210px 1fr`), neo nội bộ `#top`, `scroll-behavior: smooth`, lưới bài viết `1fr 140px` |
 | `ex09/` | Bài 09: Trang Hồ sơ cá nhân trực tuyến (CV Online) | Thẻ CV 2 cột (`280px 1fr`), Avatar tròn Flexbox (`border-radius: 50%`), chip kỹ năng (`border-radius: 999px`) |
+| `ex10/` | Bài 10: Trang Biểu mẫu liên hệ khách hàng (HTML5 Form) | Biểu mẫu `<form>`, `<label for>`, `input` (`text`/`email`/`tel`/`checkbox`), `<select>`, `<textarea>`, nút `submit`/`reset` |
 
 ## Cấu trúc chuẩn mỗi bài
 
