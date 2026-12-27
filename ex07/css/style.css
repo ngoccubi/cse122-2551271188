@@ -1,0 +1,164 @@
+:root {
+  --color-primary: #C8102E;
+  --bg-subbar: #FBE3E8;
+  --color-divider: #e0e0e0;
+  --bg-page: #F2F2F2;
+  --bg-card: #FFFFFF;
+  --color-white: #FFFFFF;
+  --color-text: #222222;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  padding: 28px 20px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background-color: var(--bg-page);
+  color: var(--color-text);
+  font-family: Arial, "Segoe UI", sans-serif;
+}
+
+main {
+  width: 100%;
+  max-width: 860px;
+}
+
+.khung-km {
+  width: 100%;
+  background-color: var(--bg-card);
+  box-shadow: 0 12px 30px rgba(0, 0, 0, 0.15);
+}
+
+.khung-km header {
+  background-color: var(--color-primary);
+  color: var(--color-white);
+  padding: 14px;
+  text-align: center;
+}
+
+.khung-km header h1 {
+  margin: 0;
+  font-size: 22px;
+  font-weight: 700;
+}
+
+.dai-phu {
+  background-color: var(--bg-subbar);
+  color: var(--color-primary);
+  font-weight: 700;
+  padding: 7px;
+  text-align: center;
+  letter-spacing: 0.4px;
+}
+
+.than-bai {
+  display: grid;
+  grid-template-columns: 1fr 1px 1fr;
+  gap: 22px;
+  padding: 24px;
+}
+
+.than-bai::before {
+  content: "";
+  grid-column: 2;
+  grid-row: 1;
+  background-color: var(--color-divider);
+}
+
+.cot-trai {
+  grid-column: 1;
+  grid-row: 1;
+}
+
+.cot-trai::after {
+  content: "";
+  display: table;
+  clear: both;
+}
+
+.cot-phai {
+  grid-column: 3;
+  grid-row: 1;
+}
+
+.anh-sp {
+  float: right;
+  width: 180px;
+  height: auto;
+  margin: 0 0 10px 16px;
+  border-radius: 4px;
+}
+
+.nhom-muc {
+  margin-bottom: 16px;
+}
+
+.nhom-muc:last-child {
+  margin-bottom: 0;
+}
+
+.muc-tieu-de {
+  margin: 0 0 8px;
+  font-size: 15px;
+  font-weight: 700;
+  color: var(--color-primary);
+}
+
+.muc-tieu-de::before {
+  content: "□ ";
+  color: var(--color-primary);
+}
+
+.nhom-muc ul {
+  margin: 0;
+  padding-left: 20px;
+  font-size: 14px;
+  line-height: 1.65;
+}
+
+.nhom-muc li {
+  margin-bottom: 6px;
+}
+
+.nhom-muc li:last-child {
+  margin-bottom: 0;
+}
+
+@media (max-width: 720px) {
+  body {
+    padding: 16px;
+  }
+
+  .than-bai {
+    grid-template-columns: 1fr;
+    gap: 18px;
+    padding: 18px;
+  }
+
+  .than-bai::before {
+    display: none;
+  }
+
+  .cot-trai,
+  .cot-phai {
+    grid-column: 1;
+    grid-row: auto;
+  }
+
+  .cot-phai {
+    border-top: 1px solid var(--color-divider);
+    padding-top: 16px;
+  }
+
+  .anh-sp {
+    width: 140px;
+  }
+}
